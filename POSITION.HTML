@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            margin:0;
+        }
+        .main1{
+            position:relative;
+            width: 100vw;
+            height: 100vh;
+        }
+        .sub11{
+            width:100vw;
+            height:75vh;
+             position: absolute;
+            top:0vw;
+            left:0vh
+            
+
+        }
+        .sub11 img{
+            width:100vw;
+            height:75vh;
+            object-fit: cover;
+           
+
+        }
+      
+        .sub12{
+            position: absolute;
+            width:100vw;
+            height:25vh;
+            top:75vh;
+            overflow: hidden;
+            transition: all 2s ease-in-out;
+
+        }
+        .sub12 img{
+            width: 100vw;
+            height:75vh;
+            border-radius: 20px;
+        }
+        .main1:hover .sub12{
+            height: 75vh;
+            top:25vh;
+        }
+        .sub13{
+            position: absolute;
+            top:3vh;
+            color:rgb(81, 2, 2);
+            right:3vw;
+            font-size:x-large;    
+            font-family:Arial, Helvetica, sans-serif;   
+            font-style:italic; 
+            font-weight: bolder;
+        }
+        .sub13 td{
+            padding-left: 35px;
+        }
+        .sub14{
+            width:100vw;
+            height:30vh;
+            position:absolute;
+            bottom:45vh;
+            left: -10vw;
+            font-size: 128px;
+            text-align: center;
+    color: white;
+
+    text-shadow:
+        2px 0 red,
+        -2px 0 red,
+        0 2px red,
+        0 -2px red,
+        3px 0 yellow,
+        -3px 0 yellow,
+        0 3px yellow,
+        0 -3px yellow;
+}
+.main1:hover .sub14{
+    left:0vw;
+    bottom:15vh;
+    transition: all 2s ease-in-out;
+}
+.sub15{
+    position:absolute;
+    top:2vh;
+    left:2vw;
+}
+.sub15 img{
+    width:200px;
+}
+.main2{
+    width:100vw;
+    height:80vh;
+    position: relative;
+}
+.main2 video{
+    height:80vh;
+    position: absolute;
+    width:100vw;
+    object-fit: cover;
+}
+.main3{
+    top:0vh;
+    width: 100vw;
+    height: 100vh;
+    background-color: bisque;
+    position: relative;
+}
+.box3{
+    width:50vw;
+    height:50vh;
+     overflow: hidden;
+}
+.box3 img{
+    width:50vw;
+    height:50vh;
+    object-fit: cover;
+    transition: all 2s ease-in-out;
+
+}
+.box3 img:hover{
+    height: 80vh;
+}
+.sub31{
+    background-color: brown;
+    position: absolute;
+    left: 0vw;
+    top:0vh;
+}
+.sub32{
+    background-color: gold;
+    position:absolute;
+    right:0vw;
+    top:0vh;
+}
+.sub33{
+    background-color: purple;
+    position:absolute;
+    top:50vh;
+    left:0vw;
+}
+.sub34{
+    background-color: royalblue;
+    position:absolute;
+    right:0vw;
+    top:50vh;
+    
+}
+.main4{
+    width: 100vw;
+    height: 50vh;
+    background: linear-gradient(to right,yellow,red);
+    color:black;
+    text-align: center;
+}
+.main4 button{
+    width: 15vh;
+    height: 5vh;
+    background-color: red;
+    color: ghostwhite;
+    font-size: large;
+    border: 3px solid silver;
+}
+.main4 button:hover{
+    background-color: rgb(101, 10, 10);
+}
+        
+
+    </style>
+</head>
+<body>
+    <div class="main1">
+        <div class="sub11">
+            <img src="https://cdn.ibcstack.com/article/8c416ec9-b334-4f85-8b23-17dce53441a9/24-674c98aad397b.webp" alt="">
+        </div>
+        <div class="sub12">
+            <img src="https://images.mid-day.com/images/images/2025/jan/ajith-race-dubai_d.jpg" alt="">
+        </div>
+        <div class="sub13">
+            <table>
+                <tr>
+                    <td>HOME</td>
+                    <td>MODELS</td>
+                    <td>BOOKINGS</td>
+                    <td>RACING</td>
+                    <td>PRODUCT</td>
+                </tr>
+            </table>
+        </div>
+        <div class="sub14">
+            AJITH KUMAR RACING
+        </div>
+        <div class="sub15">
+            <img src="https://www.24hseries.com/thumbs/1440x500/@0.5x0.5/gfx/Races/24h-dubai-2025/Ajith%20Kumar%20Racing%20debuts/24H_SERIES-_Ajith_Kumar_Racing_6.jpg" alt="">
+        </div>
+    </div>
+    <div class="main2">
+        <video src= "videoplayback.mp4"
+         controls loop >
+</video>
+    </div>
+    <div class="main3">
+        <div class=" box3 sub31">
+            <img src="https://cdn.siasat.com/wp-content/uploads/2025/01/Ajith-KUMAR-1.jpg" alt="">
+        </div>
+        <div class=" box3 sub32">
+            <img src="https://th-i.thgim.com/public/entertainment/movies/z48jeh/article69087968.ece/alternates/LANDSCAPE_1200/Gg01p8Ra8AA4QCt.jpg" alt="">
+        </div>
+        <div class=" box3 sub33">
+            <img src="https://www.sakshi.com/gallery_images/2024/11/29/Ajith%20Kumar%20Poses%20with%20His%20Race%20Car%20At%20Barcelona%20F1%20Circuit_%20(5).jpg" alt="">
+        </div>
+        <div class=" box3 sub34">
+            <img src="https://assets.astroaudio.com.my/brands_syok/media/Article/2025/Jan/16/IMG_1991.jpg" alt="">
+        </div>
+        
+    </div>
+    <div class="main4">
+        <br>
+       <button>RACING</button>
+       <br>
+       <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatum reiciendis dolores beatae quo totam ipsam quisquam. Deleniti odio suscipit, voluptatibus vero architecto voluptate pariatur quod reiciendis ab facilis, ullam  Lorem ipsum dolor sit amet consectetur adipisicing elit. Officia veritatis sit tempore vero animi voluptas corrupti. Nihil, autem! Expedita necessitatibus similique accusantium? Deserunt odit reiciendis quam esse nihil dolorem fugiat.</p>
+       <br>
+       <h2>AKRacing@f1.com</h2>
+    
+       </div>
+</body>
+</html>
